@@ -1,0 +1,3 @@
+LangGraph allows stateful multi-agent workflows with human-in-the-loop approval.
+ChromaDB stores vector embeddings for fast semantic search and RAG.
+Groq API runs open-source LLMs quickly for drafting and summarization.
